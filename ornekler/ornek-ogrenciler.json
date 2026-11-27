@@ -1,0 +1,5 @@
+[
+  { "numara": "23110131001", "ad": "Ayşe", "soyad": "Yıldız", "email": "ayse.yildiz@example.com", "sinif": "4" },
+  { "numara": "23110131002", "ad": "Mehmet", "soyad": "Demir", "email": "mehmet.demir@example.com", "sinif": "4" },
+  { "numara": "23110131003", "adSoyad": "Zeynep Nur Kaya", "eposta": "zeynep.kaya@example.com", "sinif": "3" }
+]
